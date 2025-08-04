@@ -1,0 +1,24 @@
+const { ethers } = require("ethers");
+
+// RPC endpoint
+const rpc = "https://polygon-pokt.nodies.app";
+
+// Contract addresses
+const UNIVERSAL_ROUTER_ADDRESS = "0x1095692A6237d83C6a72F3F5eFEdb9A670C49223";
+const PERMIT2_ADDRESS = "0x000000000022D473030F116dDEE9F6B43aC78BA3";
+
+// Token addresses (Polygon)
+const USDC_TOKEN = "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359";
+const USDT_TOKEN = "0xc2132D05D31c914a87C6611C10748AEb04B58e8F";
+const LINK_TOKEN = "0x53E0bca35eC356BD5ddDFebbD1Fc0fD03FaBad39";
+const ALT_TOKEN = "0x14A605eE5723A61a1191f49c2533D69BC2d10920";
+
+module.exports = {
+  rpc,
+  UNIVERSAL_ROUTER_ADDRESS,
+  PERMIT2_ADDRESS,
+  USDC_TOKEN,
+  USDT_TOKEN,
+  LINK_TOKEN,
+  ALT_TOKEN,
+};
